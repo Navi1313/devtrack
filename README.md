@@ -29,8 +29,7 @@ URL: http://127.0.0.1:8000/api/issues/?id=999
 Expected: 404 Not Found { "error": "Issue not found" }
 
 <img width="1440" height="900" alt="Screenshot 2026-05-09 at 6 54 54 PM" src="https://github.com/user-attachments/assets/7aee8bc2-2595-4264-bd15-242586c481bd" />
-<img width="937" height="622" alt="Screenshot 2026-05-09 at 6 35 52 PM" src="https://github.com/user-attachments/assets/bdddc4a0-3285-4ace-bc4d-4c3aab595cc5" />
-<img width="951" height="669" alt="Screenshot 2026-05-09 at 6 36 23 PM" src="https://github.com/user-attachments/assets/b4197bdf-88e8-4da3-8cc0-a21d118cb3b5" />
-<img width="937" height="622" alt="Screenshot 2026-05-09 at 6 35 52 PM" src="https://github.com/user-attachments/assets/d8ef550f-2f6c-491c-b9c3-17b7e7cf659c" />
+
+<img width="937" height="622" alt="Screenshot 2026-05-09 at 6 35 52 PM" src="https://github.com/user-attachments/assets/a22e4ffd-9425-49a9-ac4d-72166ea66238" />
 
 
