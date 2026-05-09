@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Rahul Sharma",
+    "email": "rahul@company.com",
+    "team": "backend"
+  },
+  {
+    "id": 2,
+    "name": "Vikram Sharma",
+    "email": "vickram@company.com",
+    "team": "frontend"
+  },
+  {
+    "id": 2,
+    "name": "Vikram Sharma",
+    "email": "vickram@company.com",
+    "team": "frontend"
+  },
+  {
+    "id": 2,
+    "name": "Vikram Sharma",
+    "email": "vickram@company.com",
+    "team": "frontend"
+  }
+]
